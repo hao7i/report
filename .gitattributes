@@ -1,0 +1,9 @@
+# Normalize all text files to LF in the repository and working tree,
+# matching end_of_line = lf in .editorconfig.
+* text=auto eol=lf
+
+# Binary files
+*.png binary
+*.jpg binary
+*.gif binary
+*.ico binary
